@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <circle cx="64" cy="64" r="60" fill="#fff"/>
+  <circle cx="64" cy="64" r="56" fill="none" stroke="#ffd400" stroke-width="11"/>
+  <circle cx="64" cy="64" r="48" fill="none" stroke="#0a0a0a" stroke-width="3"/>
+  <path d="M47 25c15-7 31-10 32-3 1 5-3 6-9 5l-18 9 6 12-3 39h-12l2-34-7-12c-2-7 1-12 9-16z" fill="#ffd400"/>
+  <path d="M74 37c12-7 30-3 31 13-1 5-9 5-16 4l-11 19 16-5c10-2 19 4 24 14 4 8 1 16-7 20-9 4-22 0-30-10L67 74z" fill="#0a0a0a"/>
+  <path d="M27 89h74l-8 14H35z" fill="#ffd400" stroke="#0a0a0a" stroke-width="3"/>
+  <text x="64" y="101" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="10" fill="#0a0a0a">SPARK</text>
+</svg>
